@@ -1,4 +1,4 @@
-# Programación Orientada a Objetos
+# ¿Qué es la programación Orientada a Objetos?
 Es un paradigma de la programación que se basa principalmente en clases y objetos. Esta forma de programación suele ser usada para estructurar software en partes simples que sean reutilizables para crear instancias individuales de objetos.
 ![](https://i.ibb.co/YyxsHpg/Whats-App-Image-2022-04-21-at-6-53-51-PM.jpg)
 
